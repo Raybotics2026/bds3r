@@ -1,8 +1,6 @@
-## Robot Strategy
+## Robot Game and Strategy Plan
 
 A high-scoring Robot Game performance requires clear prioritization, time management, and contingency preparation during the 2.5-minute match window.
-
-### Strategic Priorities
 
 - **Mission Prioritization:** We group missions geographically across the mat, combining multiple objectives into single launch runs to minimize return travel and transition time in home base.
 - **2.5-Minute Match Management:** Each team member has a specific designated role (technician, attachment handler, program selector) to ensure swift attachment swaps within seconds.
