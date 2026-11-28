@@ -228,3 +228,47 @@ section {
     margin-right: 12px;
     border: 2px solid var(--rb-accent);
 }
+
+/* ====================================
+   Invasive Species Carousel
+   ==================================== */
+
+.invasive-carousel {
+    max-width: 760px;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #e2e8f0;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12);
+}
+
+.invasive-carousel .carousel-item {
+    height: 520px;
+}
+
+.invasive-carousel .carousel-item img {
+    height: 520px;
+    object-fit: contain;
+}
+
+.invasive-carousel .carousel-control-prev,
+.invasive-carousel .carousel-control-next {
+    width: 10%;
+}
+
+.invasive-carousel .carousel-indicators {
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .invasive-carousel .carousel-item,
+    .invasive-carousel .carousel-item img {
+        height: 380px;
+    }
+}
+
+@media (max-width: 480px) {
+    .invasive-carousel .carousel-item,
+    .invasive-carousel .carousel-item img {
+        height: 280px;
+    }
+}
