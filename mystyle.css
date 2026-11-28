@@ -272,3 +272,26 @@ section {
         height: 280px;
     }
 }
+
+/* ====================================
+   Sponsor Logo
+   ==================================== */
+
+.sponsor-logo {
+    max-width: 260px;
+    max-height: 140px;
+    object-fit: contain;
+}
+
+/* ====================================
+   Grafe Images
+   ==================================== */
+
+.grafe-image {
+    width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+    border-radius: 14px;
+    background: #e2e8f0;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12);
+}
