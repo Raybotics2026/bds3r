@@ -1,11 +1,10 @@
 ## Robot Design
 
-1. Aim to finish all the missions in 2.5 minutes.
-2. Aim to finish the missions in only 8 runs.
-3. Finish the closer missions first.
-4. Complete multiple missions in one run.
-5. Use pinless attachments to work faster.
-6. Use the gyro sensor to turn accurately.
-7. Use the same base for most attachments.
-
 ### Our different versions of the robot
+
+<div class="row g-4 mt-1">
+	<div class="col-md-6"><img src="images/Robot%20version%201%201.jpeg" alt="Robot version 1, image 1" class="img-fluid robot-version-image"></div>
+	<div class="col-md-6"><img src="images/Robot%20version%201%202%20.jpeg" alt="Robot version 1, image 2" class="img-fluid robot-version-image"></div>
+	<div class="col-md-6"><img src="images/Robot%20version%202%201.jpeg" alt="Robot version 2" class="img-fluid robot-version-image"></div>
+	<div class="col-md-6"><img src="images/Robot%20version%203.jpeg" alt="Robot version 3" class="img-fluid robot-version-image"></div>
+</div>
