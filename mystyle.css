@@ -323,7 +323,7 @@ section {
 .innovation-project-photo {
     display: block;
     width: 100%;
-    height: 220px;
+    height: 150px;
     object-fit: contain;
     border-radius: 8px;
     background: #e2e8f0;
@@ -331,6 +331,6 @@ section {
 
 @media (max-width: 576px) {
     .innovation-project-photo {
-        height: 170px;
+        height: 110px;
     }
 }
