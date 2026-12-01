@@ -39,3 +39,12 @@ I like doing things differently and making them fun!
 **Proud of:** Having a good idea for the Lucky Leaves mission.
 
 **Excited about:** The competition.
+
+### Core Values Activities
+
+We enjoyed doing a few Core Values activities as per instructions provided on the FLL website.
+
+<div class="row g-3 my-2 team-memories-gallery">
+	<div class="col-6 col-md-4"><img src="images/Core%20values%201.jpeg" alt="Core Values activity photo 1" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4"><img src="images/Core%20values%202.jpeg" alt="Core Values activity photo 2" class="team-memory-photo"></div>
+</div>
