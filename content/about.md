@@ -47,6 +47,14 @@ Team roles help us stay organized, work on different tasks at the same time, fin
 - Shares progress with the project manager and gets approval before spending team money.
 - Contributes to coding, building, research, the innovation project, and the display board.
 
+The project manager maintained a Kanban progress board for the mission coding activities.
+
+<img src="images/Kanban%20Progress%20Board.jpeg" alt="Kanban progress board for mission coding activities" class="about-kanban-photo">
+
+And here is Rosie, our team’s cat, taking updates about the Kanban progress :D
+
+<img src="images/Rosie%20our%20team%20cat%20taking%20status%20updates%20on%20kanban%20board.jpeg" alt="Rosie the team cat taking Kanban progress updates" class="about-kanban-photo">
+
 ### Our Focus Areas
 - **Engineering:** Building robust mechanisms, quick-swap attachments, and modular chassis designs.
 - **Autonomous Coding:** Developing sensor-guided navigation using gyro sensors and dual color line trackers.

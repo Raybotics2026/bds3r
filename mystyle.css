@@ -316,6 +316,15 @@ section {
     font-weight: 700;
 }
 
+.about-kanban-photo {
+    display: block;
+    width: 100%;
+    max-height: 320px;
+    margin: 0.75rem 0 1.25rem;
+    object-fit: contain;
+    object-position: left center;
+}
+
 @media (max-width: 576px) {
     .robot-version-image {
         height: 160px;
