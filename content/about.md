@@ -56,7 +56,7 @@ The project manager maintained a Kanban progress board for the mission coding ac
 
 And here is Rosie, our team’s cat, taking updates about the Kanban progress :D
 
-<img src="images/Rosie%20our%20team%20cat%20taking%20status%20updates%20on%20kanban%20board.jpeg" alt="Rosie the team cat taking Kanban progress updates" class="about-kanban-photo">
+<img src="images/Rosie%20our%20team%20cat%20taking%20status%20updates%20on%20kanban%20board2.jpeg" alt="Rosie the team cat taking Kanban progress updates" class="about-kanban-photo">
 
 ### Some memories of our great team
 
