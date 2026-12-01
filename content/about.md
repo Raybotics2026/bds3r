@@ -58,4 +58,17 @@ And here is Rosie, our team’s cat, taking updates about the Kanban progress :D
 
 <img src="images/Rosie%20our%20team%20cat%20taking%20status%20updates%20on%20kanban%20board.jpeg" alt="Rosie the team cat taking Kanban progress updates" class="about-kanban-photo">
 
+### Some memories of our great team
+
+<div class="row g-3 team-memories-gallery">
+	<div class="col-6 col-md-4 col-xl-3"><figure><img src="images/AI%20website%20training.jpeg" alt="AI website creation training" class="team-memory-photo"><figcaption>AI Website creation training</figcaption></figure></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/All%20kids%20at%20work%201.jpeg" alt="All kids at work, photo 1" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/All%20kids%20at%20work%202.jpeg" alt="All kids at work, photo 2" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/All%20kids%20at%20work%203.jpeg" alt="All kids at work, photo 3" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/All%20kids%20at%20work%204.jpeg" alt="All kids at work, photo 4" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/All%20kids%20at%20work%205.jpeg" alt="All kids at work, photo 5" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/Kids%20team%20awards%201.jpeg" alt="Team awards, photo 1" class="team-memory-photo"></div>
+	<div class="col-6 col-md-4 col-xl-3"><img src="images/Kids%20team%20awards%202.jpeg" alt="Team awards, photo 2" class="team-memory-photo"></div>
+</div>
+
 

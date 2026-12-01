@@ -325,6 +325,36 @@ section {
     object-position: left center;
 }
 
+.team-memories-gallery {
+    align-items: stretch;
+}
+
+.team-memories-gallery figure {
+    margin: 0;
+}
+
+.team-memory-photo {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #e2e8f0;
+}
+
+.team-memories-gallery figcaption {
+    margin-top: 0.4rem;
+    color: var(--rb-secondary);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+    .team-memory-photo {
+        height: 115px;
+    }
+}
+
 @media (max-width: 576px) {
     .robot-version-image {
         height: 120px;
