@@ -315,3 +315,22 @@ section {
     color: var(--rb-secondary);
     font-weight: 700;
 }
+
+.innovation-photo-gallery {
+    align-items: stretch;
+}
+
+.innovation-project-photo {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #e2e8f0;
+}
+
+@media (max-width: 576px) {
+    .innovation-project-photo {
+        height: 170px;
+    }
+}
