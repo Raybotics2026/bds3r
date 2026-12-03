@@ -62,6 +62,12 @@ And here is Rosie, our team’s cat, taking updates about the Kanban progress :D
 
 <img src="images/Rosie%20our%20team%20cat%20taking%20status%20updates%20on%20kanban%20board2.jpeg" alt="Rosie the team cat taking Kanban progress updates" class="about-kanban-photo">
 
+### Our Display Board
+
+We had a lot of ideas for the display board, so our coach asked us to first design it in Canva. She said to make it very colorful. We decided to include pictures of all the invasive species that we researched and learned that invasive species are transported by humans, especially for their ornamental value, because many of them look beautiful.
+
+<img src="images/Canva%20bord.JPG" alt="Canva display board design" class="about-kanban-photo">
+
 ### Some memories of our great team
 
 <div class="row g-3 team-memories-gallery">
