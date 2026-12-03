@@ -81,4 +81,6 @@ We had a lot of ideas for the display board, so our coach asked us to first desi
 	<div class="col-6 col-md-4 col-xl-3"><img src="images/Kids%20team%20awards%202.jpeg" alt="Team awards, photo 2" class="team-memory-photo"></div>
 </div>
 
+<p class="team-awards-label text-center fw-semibold">Team Awards</p>
+
 
