@@ -372,3 +372,26 @@ section {
     border-radius: 10px;
     box-shadow: 0 6px 20px rgba(15, 23, 42, 0.12);
 }
+
+/* ====================================
+   Run Strategy and Average Run-time Chart Images
+   ==================================== */
+
+.strategy-photo-gallery {
+    align-items: stretch;
+}
+
+.strategy-photo {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #e2e8f0;
+}
+
+@media (max-width: 576px) {
+    .strategy-photo {
+        height: 180px;
+    }
+}
