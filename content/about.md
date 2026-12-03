@@ -50,6 +50,10 @@ Team roles help us stay organized, work on different tasks at the same time, fin
 #### Ryan - Chief Tester
 - Tests the robot, attachments, and mission routines, and shares results with the team so they can improve reliability.
 
+First we planned our activities in Google Sheets, but for the mission coding and strategy the coach asked us to keep a Kanban board, which was a lot easier to use.
+
+<img src="images/Project%20Plan.JPG" alt="Project Plan" class="about-kanban-photo">
+
 The project manager maintained a Kanban progress board for the mission coding activities.
 
 <img src="images/Kanban%20Progress%20Board.jpeg" alt="Kanban progress board for mission coding activities" class="about-kanban-photo">
