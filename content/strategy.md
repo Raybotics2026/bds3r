@@ -26,12 +26,3 @@ Here is the final code for the robot game. We did a lot of refining to reduce th
   <div class="col-6 col-md-4"><img src="images/marker%204.jpeg" alt="Robot position marker 4" class="strategy-photo"></div>
   <div class="col-6 col-md-4"><img src="images/marker%205.jpeg" alt="Robot position marker 5" class="strategy-photo"></div>
 </div>
-
-<div class="llsp-code-viewer mt-4">
-  <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-    <h4 class="mb-0">Run 1 Block Code</h4>
-    <a class="btn btn-outline-primary btn-sm" href="images/code%20blocks/Run%201%20%2024_11_2026%20.llsp3" download>Download .llsp3</a>
-  </div>
-  <img src="images/run1-block-code.svg" alt="View-only image of the Run 1 LEGO SPIKE block code" class="llsp-code-photo img-fluid">
-  <p class="small text-muted mt-2 mb-0">View-only block-code image. The original .llsp3 file remains available for download.</p>
-</div>

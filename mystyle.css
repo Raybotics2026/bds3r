@@ -395,24 +395,3 @@ section {
         height: 180px;
     }
 }
-
-/* ====================================
-   LLSP3 Robot Block Code Photo Viewer
-   ==================================== */
-
-.llsp-code-viewer {
-    padding: 1.25rem;
-    border: 1px solid #dbe4ef;
-    border-radius: 10px;
-    background: #f8fafc;
-}
-
-.llsp-code-photo {
-    display: block;
-    width: 100%;
-    max-height: 760px;
-    object-fit: contain;
-    border: 1px solid #dbe4ef;
-    border-radius: 8px;
-    background: #fff;
-}
