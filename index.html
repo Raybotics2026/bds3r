@@ -254,6 +254,14 @@
                         <p>
                             Here is the final code for the robot game. We did a lot of refining to reduce the run time. First, we changed the robot paths in the runs to reduce the run time. Then we changed some attachments and tried to reuse the same attachment for multiple runs to reduce the run time. We used My Blocks and combined all the code into one program so we only had to press the right key to run the robot. This saved time because we no longer needed to look for the program number for each run. However, we saw that we were taking too long to place the robot in the proper position, which caused the run to fail. To make it easier to place the robot in the correct position, we created position markers. Then our coach printed out the home section of the blue side and the red side, and we drew the marker positions on them to take with us for the robot game.
                         </p>
+                        <div class="llsp-code-viewer mt-4">
+                            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                                <h4 class="mb-0">Run 1 Block Code</h4>
+                                <a class="btn btn-outline-primary btn-sm" href="images/code%20blocks/Run%201%20%2024_11_2026%20.llsp3" download>Download .llsp3</a>
+                            </div>
+                            <p id="llsp-code-status" class="text-muted" aria-live="polite">Loading block code...</p>
+                            <div id="llsp-code-blocks" class="llsp-block-stacks"></div>
+                        </div>
                         <div class="row g-3 mt-2 strategy-photo-gallery">
                             <div class="col-6 col-md-4"><img src="images/Marker%201.jpeg" alt="Robot position marker 1" class="strategy-photo"></div>
                             <div class="col-6 col-md-4"><img src="images/marker%202.jpeg" alt="Robot position marker 2" class="strategy-photo"></div>
@@ -428,6 +436,9 @@
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script src="content/invasive-species-data.js"></script>
 
+    <!-- JSZip for reading the .llsp3 project package in the browser -->
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+
     <!-- Markdown Dynamic Loader -->
     <script>
         async function loadMarkdownContent() {
@@ -495,9 +506,107 @@
             status.textContent = `${records.length} invasive species from our worksheet. Scroll down to browse the full list.`;
         }
 
+        async function renderLlspBlockCode() {
+            const status = document.getElementById('llsp-code-status');
+            const container = document.getElementById('llsp-code-blocks');
+            if (!status || !container) return;
+
+            const projectUrl = 'images/code%20blocks/Run%201%20%2024_11_2026%20.llsp3';
+            const opcodeLabels = {
+                flipperevents_whenProgramStarts: 'When program starts',
+                flippermove_setMovementPair: 'Set movement pair',
+                flippermove_move: 'Move',
+                flippersensors_resetYaw: 'Reset yaw',
+                flippermove_movementSpeed: 'Set movement speed',
+                flippermove_startSteer: 'Start steering',
+                flippermove_stopMove: 'Stop moving',
+                flippermotor_motorSetSpeed: 'Set motor speed',
+                flippermotor_motorTurnForDirection: 'Turn motor for direction',
+                control_wait: 'Wait',
+                control_wait_until: 'Wait until',
+                flippersensors_orientationAxis: 'Yaw angle',
+                operator_gt: 'Greater than',
+                operator_mathop: 'Math operation'
+            };
+
+            const readableValue = (value) => {
+                if (value == null) return '';
+                if (Array.isArray(value)) {
+                    if (value.length >= 2 && typeof value[1] !== 'object') return String(value[1]);
+                    return value.map(readableValue).filter(Boolean).join(' ');
+                }
+                if (typeof value === 'object') {
+                    if (typeof value.name === 'string') return value.name;
+                    if (typeof value[0] === 'string') return value[0];
+                }
+                return String(value);
+            };
+
+            try {
+                const response = await fetch(projectUrl);
+                if (!response.ok) throw new Error(`Could not load ${projectUrl}`);
+
+                const outer = await JSZip.loadAsync(await response.arrayBuffer());
+                const scratchBuffer = await outer.file('scratch.sb3').async('arraybuffer');
+                const inner = await JSZip.loadAsync(scratchBuffer);
+                const project = JSON.parse(await inner.file('project.json').async('text'));
+
+                let blockCount = 0;
+                let topStackCount = 0;
+                const fragment = document.createDocumentFragment();
+
+                project.targets.forEach((target) => {
+                    if (target.isStage) return;
+                    const blocks = target.blocks || {};
+                    const topIds = Object.keys(blocks).filter((id) => blocks[id].topLevel);
+                    topStackCount += topIds.length;
+                    blockCount += Object.keys(blocks).length;
+
+                    topIds.forEach((topId, stackIndex) => {
+                        const stack = document.createElement('div');
+                        stack.className = 'llsp-block-stack';
+
+                        const title = document.createElement('h5');
+                        title.textContent = `Block Stack ${stackIndex + 1}`;
+                        stack.appendChild(title);
+
+                        let id = topId;
+                        let chainCount = 0;
+                        while (id && blocks[id] && chainCount < 500) {
+                            const block = blocks[id];
+                            const item = document.createElement('div');
+                            item.className = 'llsp-block';
+
+                            const names = [];
+                            Object.values(block.fields || {}).forEach((field) => names.push(readableValue(field)));
+                            Object.values(block.inputs || {}).forEach((input) => names.push(readableValue(input)));
+
+                            item.textContent = opcodeLabels[block.opcode] || block.opcode
+                                .replace(/^flipper/, '')
+                                .replace(/_/g, ' ');
+                            if (names.filter(Boolean).length) {
+                                item.textContent += ` — ${names.filter(Boolean).join(', ')}`;
+                            }
+                            stack.appendChild(item);
+                            id = block.next;
+                            chainCount += 1;
+                        }
+                        fragment.appendChild(stack);
+                    });
+                });
+
+                container.replaceChildren(fragment);
+                status.textContent = `${topStackCount} block stacks, ${blockCount} blocks.`;
+            } catch (error) {
+                status.textContent = 'The block code could not be displayed in this browser.';
+                console.error(error);
+            }
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             loadMarkdownContent();
             renderInvasiveSpeciesList();
+            renderLlspBlockCode();
         });
     </script>
 

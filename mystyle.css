@@ -395,3 +395,43 @@ section {
         height: 180px;
     }
 }
+
+/* ====================================
+   LLSP3 Robot Block Code Viewer
+   ==================================== */
+
+.llsp-code-viewer {
+    padding: 1.25rem;
+    border: 1px solid #dbe4ef;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.llsp-block-stacks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.llsp-block-stack {
+    min-width: 0;
+    padding: 1rem;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.llsp-block-stack h5 {
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+.llsp-block {
+    margin: 0.35rem 0;
+    padding: 0.55rem 0.75rem;
+    border-radius: 6px;
+    background: #4a90d9;
+    color: #fff;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
