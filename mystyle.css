@@ -395,3 +395,37 @@ section {
         height: 180px;
     }
 }
+
+/* ====================================
+   Run PDF Details
+   ==================================== */
+
+.run-pdf-list {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.run-pdf-item {
+    min-width: 0;
+}
+
+.run-pdf-item h4 {
+    margin-bottom: 0.75rem;
+}
+
+.run-pdf-item object,
+.run-pdf-list object {
+    display: block;
+    width: 100%;
+    height: 700px;
+    border: 1px solid #dbe4ef;
+    border-radius: 8px;
+    background: #fff;
+}
+
+@media (max-width: 576px) {
+    .run-pdf-item object,
+    .run-pdf-list object {
+        height: 520px;
+    }
+}
