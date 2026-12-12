@@ -27,34 +27,3 @@ Here is the final code for the robot game. We did a lot of refining to reduce th
   <div class="col-6 col-md-4"><img src="images/marker%205.jpeg" alt="Robot position marker 5" class="strategy-photo"></div>
 </div>
 
-### Run Details
-
-#### Run 1
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%201.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%201.pdf" target="_blank" rel="noopener noreferrer">Open Run 1 PDF</a></p></object>
-
-#### Run 2
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%202.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%202.pdf" target="_blank" rel="noopener noreferrer">Open Run 2 PDF</a></p></object>
-
-#### Run 3
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%203.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%203.pdf" target="_blank" rel="noopener noreferrer">Open Run 3 PDF</a></p></object>
-
-#### Run 4
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%204.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%204.pdf" target="_blank" rel="noopener noreferrer">Open Run 4 PDF</a></p></object>
-
-#### Run 5
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%205.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%205.pdf" target="_blank" rel="noopener noreferrer">Open Run 5 PDF</a></p></object>
-
-#### Run 6
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%206.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%206.pdf" target="_blank" rel="noopener noreferrer">Open Run 6 PDF</a></p></object>
-
-#### Run 7
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%207.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%207.pdf" target="_blank" rel="noopener noreferrer">Open Run 7 PDF</a></p></object>
-
-#### Run 8
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%208.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%208.pdf" target="_blank" rel="noopener noreferrer">Open Run 8 PDF</a></p></object>
-
-#### Run 9
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%209.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%209.pdf" target="_blank" rel="noopener noreferrer">Open Run 9 PDF</a></p></object>
-
-#### Run 10
-<object data="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%2010.pdf" type="application/pdf"><p><a href="https://raw.githubusercontent.com/Raybotics2026/bds3r/main/images/Run%2010.pdf" target="_blank" rel="noopener noreferrer">Open Run 10 PDF</a></p></object>
