@@ -27,3 +27,18 @@ Here is the final code for the robot game. We did a lot of refining to reduce th
   <div class="col-6 col-md-4"><img src="images/marker%205.jpeg" alt="Robot position marker 5" class="strategy-photo"></div>
 </div>
 
+### Run Details
+
+<div class="run-pdf-list">
+  <section class="run-pdf-item"><h4>Run 1</h4><a href="images/Run%201.pdf" download>Download Run 1 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 2</h4><a href="images/Run%202.pdf" download>Download Run 2 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 3</h4><a href="images/Run%203.pdf" download>Download Run 3 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 4</h4><a href="images/Run%204.pdf" download>Download Run 4 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 5</h4><a href="images/Run%205.pdf" download>Download Run 5 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 6</h4><a href="images/Run%206.pdf" download>Download Run 6 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 7</h4><a href="images/Run%207.pdf" download>Download Run 7 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 8</h4><a href="images/Run%208.pdf" download>Download Run 8 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 9</h4><a href="images/Run%209.pdf" download>Download Run 9 PDF</a></section>
+  <section class="run-pdf-item"><h4>Run 10</h4><a href="images/Run%2010.pdf" download>Download Run 10 PDF</a></section>
+</div>
+
