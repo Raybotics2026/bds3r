@@ -27,7 +27,7 @@ Here is the final code for the robot game. We did a lot of refining to reduce th
   <div class="col-6 col-md-4"><img src="images/marker%205.jpeg" alt="Robot position marker 5" class="strategy-photo"></div>
 </div>
 
-### Run Details
+### Run details before qualifiers
 
 <div class="run-pdf-list">
   <section class="run-pdf-item"><h4>Run 1</h4><a href="images/Run%201.pdf" download>Download Run 1 PDF</a></section>
@@ -40,5 +40,13 @@ Here is the final code for the robot game. We did a lot of refining to reduce th
   <section class="run-pdf-item"><h4>Run 8</h4><a href="images/Run%208.pdf" download>Download Run 8 PDF</a></section>
   <section class="run-pdf-item"><h4>Run 9</h4><a href="images/Run%209.pdf" download>Download Run 9 PDF</a></section>
   <section class="run-pdf-item"><h4>Run 10</h4><a href="images/Run%2010.pdf" download>Download Run 10 PDF</a></section>
+</div>
+
+### Learnings from qualifiers
+
+After the qualifiers, the whole team got together and wrote down our observations and learnings.
+
+<div class="row g-3 mt-2 strategy-photo-gallery">
+  <div class="col-md-6"><img src="images/learning%201.jpeg" alt="Team observations and learnings after qualifiers" class="strategy-photo"></div>
 </div>
 
